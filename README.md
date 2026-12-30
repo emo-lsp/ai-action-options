@@ -2,16 +2,16 @@
 
 为 SillyTavern 对话生成贴合当前剧情的行动选项，让每一轮回复都有可继续推进的方向。
 
-**当前版本：1.6.8 · 作者：emo的lsp**
+**当前版本：1.6.9 · 作者：emo的lsp**
 
 ## 功能
 
 | 功能 | 说明 |
 | --- | --- |
 | 自动生成 | AI 回复完成后生成行动选项，也可手动重新生成 |
-| 行动模板 | 选择内置模板或配置自定义模板 |
+| 行动模板 | 在概览切换和预览模板，支持独立编辑两个自定义模板 |
 | 剧情上下文 | 结合最近回复、角色资料与勾选的世界书条目 |
-| 历史摘要 | 读取较早剧情摘要，支持自动识别、自定义标签和逐楼层预览 |
+| 历史摘要 | 默认关闭，可读取较早剧情摘要，支持自动识别、自定义标签和逐楼层预览 |
 | 外接模型 | 支持 DeepSeek 与自定义兼容接口 |
 | 更新中心 | 自动检查、红点提醒、版本说明、端点选择和手动安装 |
 
@@ -29,7 +29,7 @@
 2. 将名称设为“AI 行动选项”，在“脚本内容”中填写：
 
 ```js
-import 'https://testingcf.jsdelivr.net/gh/emo-lsp/ai-action-options@main/versions/1.6.8/index.js';
+import 'https://testingcf.jsdelivr.net/gh/emo-lsp/ai-action-options@main/versions/1.6.9/index.js';
 ```
 
 3. 保存并启用脚本，打开脚本设置完成模型配置。
@@ -39,13 +39,13 @@ import 'https://testingcf.jsdelivr.net/gh/emo-lsp/ai-action-options@main/version
 **jsDelivr**
 
 ```js
-import 'https://cdn.jsdelivr.net/gh/emo-lsp/ai-action-options@main/versions/1.6.8/index.js';
+import 'https://cdn.jsdelivr.net/gh/emo-lsp/ai-action-options@main/versions/1.6.9/index.js';
 ```
 
 **GitHub Raw**
 
 ```js
-import 'https://raw.githubusercontent.com/emo-lsp/ai-action-options/main/versions/1.6.8/index.js';
+import 'https://raw.githubusercontent.com/emo-lsp/ai-action-options/main/versions/1.6.9/index.js';
 ```
 
 不同端点的可达性取决于网络环境，部分网络需要代理。
@@ -53,9 +53,9 @@ import 'https://raw.githubusercontent.com/emo-lsp/ai-action-options/main/version
 ## 首次配置
 
 1. 在“外接 API”中选择服务商，填写 API Key 和模型；自定义接口还需填写 Base URL。
-2. 在“生成与模板”中选择行动模板，并按需调整最近回复与历史摘要范围。
-3. 在“附加世界书”中检查当前角色的资料条目。
-4. 开启自动生成，或使用脚本的手动重新生成按钮。
+2. 在“概览”选择行动模板并预览，按需开启自动生成，也可使用手动重新生成按钮。
+3. 在“生成设置”调整最近回复层数、历史摘要和进度弹窗。历史摘要默认关闭，进度弹窗默认开启。
+4. 在“世界书和模板”检查角色资料。点条目标题或摘要查看全文，点左侧方框切换勾选。
 
 设置修改后自动保存。更长的上下文通常消耗更多 Token，请按剧情需要配置。
 
@@ -91,4 +91,4 @@ CDN 清单可能尚未同步。切换到 GitHub Raw 后点击“立即检查”�
 
 ## 更新记录
 
-查看 [完整更新记录](CHANGELOG.md) 或 [1.6.8 发布说明](release-notes/1.6.8.md)。
+查看 [完整更新记录](CHANGELOG.md) 或 [1.6.9 发布说明](release-notes/1.6.9.md)。
